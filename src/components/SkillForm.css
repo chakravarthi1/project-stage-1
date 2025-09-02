@@ -1,0 +1,39 @@
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 10px auto;
+  max-width: 320px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.skill-option {
+  display: flex;
+  align-items: center;
+  margin: 6px 0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.skill-option input {
+  margin-right: 10px;
+  transform: scale(1.2); 
+}
+
+.save-btn {
+  margin-top: 15px;
+  padding: 8px 15px;
+  background: #3498db;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.save-btn:hover {
+  background: #2980b9;
+}
